@@ -1,0 +1,112 @@
+=========================================
+   PLAGIARISM DETECTION REPORT
+=========================================
+
+DOCUMENTS (6)
+  doc1.txt: 48 words, top: and(3) solar(3) the(3) 
+  doc2.txt: 46 words, top: and(3) solar(3) a(2) 
+  doc3.txt: 49 words, top: the(4) a(2) side(2) 
+  doc4.txt: 43 words, top: and(3) a(2) of(2) 
+  essay_copied.pdf: 63 words, top: solar(4) and(3) a(2) 
+  essay_original.pdf: 66 words, top: the(5) solar(4) and(3) 
+
+SUMMARY (highest similarity first)
+  #   Document A          Document B          Score    Verdict
+  1   doc1.txt            essay_original.pdf  96.1%    HIGH
+  2   doc2.txt            essay_copied.pdf    95.6%    HIGH
+  3   doc1.txt            doc2.txt            81.0%    HIGH
+  4   doc2.txt            essay_original.pdf  77.4%    HIGH
+  5   doc1.txt            essay_copied.pdf    76.2%    HIGH
+  6   essay_copied.pdf    essay_original.pdf  64.3%    MODERATE
+  7   doc1.txt            doc4.txt            62.8%    MODERATE
+  8   doc4.txt            essay_original.pdf  58.6%    MODERATE
+  9   doc2.txt            doc4.txt            58.2%    MODERATE
+  10  doc4.txt            essay_copied.pdf    58.0%    MODERATE
+  11  doc3.txt            essay_original.pdf  17.7%    LOW
+  12  doc1.txt            doc3.txt            17.5%    LOW
+  13  doc2.txt            doc3.txt            15.3%    LOW
+  14  doc3.txt            essay_copied.pdf    14.1%    LOW
+  15  doc3.txt            doc4.txt            13.2%    LOW
+
+DETAILS (pairs scoring 40% or more)
+
+  doc1.txt  vs  essay_original.pdf
+    Word frequency (cosine) :   92.2%
+    Shared vocabulary       :   79.2%
+    Common phrases          :  100.0%
+    FINAL SCORE             :   96.1%  -> HIGH - likely plagiarism
+    Shared phrases (46): "solar energy is"  "energy is a"  "is a clean"  "a clean and"  ...
+
+  doc2.txt  vs  essay_copied.pdf
+    Word frequency (cosine) :   91.1%
+    Shared vocabulary       :   74.0%
+    Common phrases          :  100.0%
+    FINAL SCORE             :   95.6%  -> HIGH - likely plagiarism
+    Shared phrases (44): "solar energy is"  "energy is a"  "is a clean"  "a clean and"  ...
+
+  doc1.txt  vs  doc2.txt
+    Word frequency (cosine) :   91.6%
+    Shared vocabulary       :   74.4%
+    Common phrases          :   70.5%
+    FINAL SCORE             :   81.0%  -> HIGH - likely plagiarism
+    Shared phrases (31): "solar energy is"  "energy is a"  "is a clean"  "a clean and"  ...
+
+  doc2.txt  vs  essay_original.pdf
+    Word frequency (cosine) :   84.3%
+    Shared vocabulary       :   60.4%
+    Common phrases          :   70.5%
+    FINAL SCORE             :   77.4%  -> HIGH - likely plagiarism
+    Shared phrases (31): "solar energy is"  "energy is a"  "is a clean"  "a clean and"  ...
+
+  doc1.txt  vs  essay_copied.pdf
+    Word frequency (cosine) :   85.0%
+    Shared vocabulary       :   60.0%
+    Common phrases          :   67.4%
+    FINAL SCORE             :   76.2%  -> HIGH - likely plagiarism
+    Shared phrases (31): "solar energy is"  "energy is a"  "is a clean"  "a clean and"  ...
+
+  essay_copied.pdf  vs  essay_original.pdf
+    Word frequency (cosine) :   77.8%
+    Shared vocabulary       :   50.8%
+    Common phrases          :   50.8%
+    FINAL SCORE             :   64.3%  -> MODERATE - needs review
+    Shared phrases (31): "solar energy is"  "energy is a"  "is a clean"  "a clean and"  ...
+
+  doc1.txt  vs  doc4.txt
+    Word frequency (cosine) :   71.9%
+    Shared vocabulary       :   48.1%
+    Common phrases          :   53.7%
+    FINAL SCORE             :   62.8%  -> MODERATE - needs review
+    Shared phrases (22): "solar energy is"  "energy is a"  "is a clean"  "a clean and"  ...
+
+  doc4.txt  vs  essay_original.pdf
+    Word frequency (cosine) :   63.6%
+    Shared vocabulary       :   40.3%
+    Common phrases          :   53.7%
+    FINAL SCORE             :   58.6%  -> MODERATE - needs review
+    Shared phrases (22): "solar energy is"  "energy is a"  "is a clean"  "a clean and"  ...
+
+  doc2.txt  vs  doc4.txt
+    Word frequency (cosine) :   70.0%
+    Shared vocabulary       :   43.4%
+    Common phrases          :   46.3%
+    FINAL SCORE             :   58.2%  -> MODERATE - needs review
+    Shared phrases (19): "solar energy is"  "energy is a"  "is a clean"  "a clean and"  ...
+
+  doc4.txt  vs  essay_copied.pdf
+    Word frequency (cosine) :   69.7%
+    Shared vocabulary       :   43.5%
+    Common phrases          :   46.3%
+    FINAL SCORE             :   58.0%  -> MODERATE - needs review
+    Shared phrases (19): "solar energy is"  "energy is a"  "is a clean"  "a clean and"  ...
+
+  5 more pair(s) scored below 40% (LOW) - see the summary above.
+
+SIMILARITY MATRIX (final score %)
+                      doc1.txt            doc2.txt            doc3.txt            doc4.txt            essay_copied.pdf    essay_original.pdf  
+  doc1.txt            100.0               81.0                17.5                62.8                76.2                96.1                
+  doc2.txt            81.0                100.0               15.3                58.2                95.6                77.4                
+  doc3.txt            17.5                15.3                100.0               13.2                14.1                17.7                
+  doc4.txt            62.8                58.2                13.2                100.0               58.0                58.6                
+  essay_copied.pdf    76.2                95.6                14.1                58.0                100.0               64.3                
+  essay_original.pdf  96.1                77.4                17.7                58.6                64.3                100.0               

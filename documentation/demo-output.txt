@@ -1,0 +1,135 @@
+=== Plagiarism Detection Using Word Frequency ===
+
+===== OBJECTS, INHERITANCE, POLYMORPHISM =====
+  Student Muskan
+    (a student named Muskan)
+  Teacher Ms. Sharma
+  Student Prachi
+    (a student named Prachi)
+  Teacher Mr. Singh reviews essay.txt written by Student Harshita
+  Cosine (word frequency) = 63.2%
+  Jaccard (shared vocabulary) = 33.3%
+  student 1 total marks = 17
+  student 2 total marks = 13
+  student 3 total marks = 19
+  documents created so far (static counter): 1
+
+===== STRINGS AND WRAPPER CLASSES =====
+  a == b       : true
+  a == c       : false
+  a.equals(c)  : true
+  a == c.intern(): true
+  after s.toUpperCase(): hello
+  after s = s.toUpperCase(): HELLO
+  StringBuilder: >> Java is fun (length 14)
+  StringBuffer : safe for threads
+  5000 appends: String '+' = 15417 us, StringBuilder = 301 us (lengths 5000/5000)
+  boxed = 42, back = 42
+  100 == 100   : true
+  1000 == 1000 : false
+  1000 equals  : true
+  Integer.parseInt("123") + 1 = 124
+  Double.parseDouble("2.5")   = 2.5
+  Integer.MAX_VALUE = 2147483647, Character.isDigit('7') = true
+  NumberFormatException: For input string: "12abc"
+
+===== EXCEPTIONS =====
+  1. unchecked: Index 5 out of bounds for length 3
+  2. 10 -> 10
+  2. bad input 'abc' -> NumberFormatException
+  2. bad input 'null' -> NullPointerException
+  2. bad input '0' -> ArithmeticException
+  3. checked: missing-file.txt (No such file or directory)
+  4. inside try
+  4. finally runs even after return
+  4. method returned: 1
+  5. level1 calls level2
+  5. level2 calls level3
+  5. caught in run(): problem created in level3
+  6. custom exception: Document 'empty.txt' is empty or has no words
+  8. validation: percent must be 0-100 but was 150
+
+===== COLLECTIONS =====
+  ArrayList : [pear, apple, pear, fig, banana, apple]  get(2) = pear
+  LinkedList: [first, pear, apple, pear, fig, banana]
+  HashSet       : [banana, apple, pear, fig]
+  LinkedHashSet : [pear, apple, fig, banana]
+  TreeSet       : [apple, banana, fig, pear]  first = apple
+  HashMap       : {banana=1, apple=2, pear=2, fig=1}
+  LinkedHashMap : {pear=2, apple=2, fig=1, banana=1}
+  TreeMap       : {apple=2, banana=1, fig=1, pear=2}
+  Queue poll    : job1, left [job2]
+  Deque as stack: pop = page2, peek = page1
+  PriorityQueue : 1 2 4 5
+  after Iterator.remove: [Asha(72), Meena(88)]
+  ListIterator backwards: Meena(88) Asha(72)
+  sorted (Comparable) : [Meena(88), Asha(72), Zoya(72)]
+  sorted by name      : [Asha(72), Meena(88), Zoya(72)]
+  marks, then name    : [Asha(72), Zoya(72), Meena(88)]
+  max/min      : 42 / 4
+  frequency of 8: 2
+  reverse+swap : [42, 8, 23, 16, 15, 8, 4]
+  binarySearch(23) in sorted list: index 5
+  unmodifiableList cannot be changed (UnsupportedOperationException)
+
+===== LAMBDAS, STREAMS, GENERICS =====
+  lambda with no parameters
+  square(5) = 25, add(2,3) = 5, isLong("banana") = true, vowels("banana") = 3
+  HELLO
+  method reference System.out::print -> solarenergysolar
+  String::length -> [5, 6, 5, 5, 6, 4, 3, 5]
+  filter-map-distinct-sorted-skip-limit: [PANEL, POWER, ROOF]
+  stream created, nothing checked yet
+  (checking solar)
+  first word starting with s: solar  (it stopped early)
+  count of words > 4 letters: 6
+  Pair list: [solar = 2, energy = 2]
+  max (bounded <T extends Comparable>): 9, pear
+  average (<? extends Number>): 5.333333333333333, 2.0
+  addNumbers into List<Number>: [1, 2, 3]
+
+===== THREADS =====
+  1. process id@host = 850@vm
+     current thread  = main
+     CPU cores       = 2 (parallelism needs several cores; concurrency also works on one core by switching)
+  2. run() x3 (same thread, one after another):
+       task done in thread main
+       task done in thread main
+       task done in thread main
+     sequential took about 601 ms
+     start() x3 (three threads at the same time):
+       task done in thread worker-0
+       task done in thread worker-1
+       task done in thread worker-2
+     concurrent took about 202 ms
+     Greeter (extends Thread) says hi from Thread-0
+  3. thread states
+     before start()          : NEW
+     inside sleep(300)       : TIMED_WAITING
+     after finishing         : TERMINATED
+     busy working            : RUNNABLE
+     waiting for a lock      : BLOCKED
+     inside wait()           : WAITING
+  4. interrupt
+     worker was interrupted and stops early
+  5. daemon? true, main daemon? false, priorities: low = 1, main = 5, max = 10 (the OS decides the real order)
+  6. race condition: 2 threads x 1000000 increments, expected 2000000
+     no protection      : 1975009   <- may be WRONG (lost updates)
+     synchronized method: 2000000
+     synchronized block : 2000000
+     AtomicInteger      : 2000000
+  7. volatile flag
+     loop saw running = false and stopped
+  8. producer-consumer (buffer size 2)
+     produced 1
+     produced 2
+     consumed 1
+     produced 3
+     consumed 2
+     produced 4
+     consumed 3
+     produced 5
+     consumed 4
+     consumed 5
+
+Program finished. Documents created: 1

@@ -1,0 +1,56 @@
+=== TEST RUN ===
+PASS  clean: punctuation and capitals
+PASS  clean: apostrophe removed
+PASS  toWords: word count
+PASS  toWords: only symbols -> no words
+PASS  phrases: a b c d -> 2 phrases
+PASS  phrases: too short text -> 0
+PASS  phrase overlap: same text = 100
+PASS  phrase size 0 is rejected
+PASS  word frequency: count of a
+PASS  word frequency: total words
+PASS  word frequency: missing word = 0
+PASS  cosine: same words = 100
+PASS  cosine: no common words = 0
+PASS  jaccard: {a,b} vs {b,c} = 33.33
+PASS  level 70 = HIGH
+PASS  level 69.9 = MODERATE
+PASS  level 40 = MODERATE
+PASS  level 39.9 = LOW
+PASS  compareTo: low < high
+PASS  final score = average of cosine and phrase
+PASS  score 150 is rejected
+PASS  empty text is rejected
+PASS  symbols-only text is rejected
+PASS  missing name is rejected
+PASS  static counter goes up by 1
+PASS  csv round trip: row count
+PASS  csv round trip: names
+PASS  csv round trip: final score
+PASS  csv: wrong column count
+PASS  csv: text instead of number
+PASS  csv: percent above 100
+PASS  missing file
+PASS  copyFile: same size
+PASS  tokenizer counts words
+PASS  test folder exists
+PASS  producer-consumer: 20 items arrive
+PASS  producer-consumer: order kept
+PASS  consumer thread finished
+PASS  checker: 3 documents -> 3 pairs
+PASS  checker: matrix is 3x3
+PASS  checker: matrix diagonal = 100
+PASS  checker: matrix is symmetric
+PASS  checker: similar texts are HIGH
+PASS  checker: different texts are LOW
+PASS  checker: needs 2 documents
+PASS  checker: duplicate names rejected
+PASS  manager: highest first
+PASS  manager: top(1) size
+PASS  manager: atLeast(70)
+PASS  manager: names sorted
+PASS  manager: remove below 70
+PASS  manager: one left
+PASS  manager: list cannot be changed from outside
+
+Passed: 53   Failed: 0

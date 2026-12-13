@@ -1,0 +1,124 @@
+=== Plagiarism Detection Using Word Frequency ===
+
+Files found: 4
+  docs/doc1.txt  (272 bytes, 48 words)
+  docs/doc2.txt  (265 bytes, 46 words)
+  docs/doc3.txt  (273 bytes, 49 words)
+  docs/doc4.txt  (241 bytes, 43 words)
+
+Reading documents with 2 threads...
+  Producer state before start: NEW
+  [Producer] loaded doc1.txt
+  [Consumer] received doc1.txt
+  [Producer] loaded doc2.txt
+  [Consumer] received doc2.txt
+  [Producer] loaded doc3.txt
+  [Consumer] received doc3.txt
+  [Producer] loaded doc4.txt
+  [Consumer] received doc4.txt
+  Producer state after join  : TERMINATED
+
+=========================================
+   PLAGIARISM DETECTION REPORT
+=========================================
+Documents compared: 4
+
+doc1.txt: 48 words, 38 different. Top words: and = 3  solar = 3  the = 3  
+doc2.txt: 46 words, 37 different. Top words: and = 3  solar = 3  a = 2  
+doc3.txt: 49 words, 42 different. Top words: the = 4  a = 2  side = 2  
+doc4.txt: 43 words, 39 different. Top words: and = 3  a = 2  of = 2  
+
+--- Pair 1: doc1.txt vs doc2.txt ---
+Word frequency similarity (cosine) : 91.63%
+Shared vocabulary (jaccard)        : 74.42%
+Common phrase overlap              : 70.45%
+FINAL SCORE                        : 81.04%
+Verdict                            : HIGH - likely plagiarism
+Shared words: bills(1 vs 1) can(1 vs 1) clean(1 vs 1) collect(1 vs 1) electricity(1 vs 1) energy(2 vs 2) 
+Common phrases (31):
+   - "solar energy is"
+   - "energy is a"
+   - "is a clean"
+   - "a clean and"
+   - "clean and renewable"
+   - "and renewable source"
+   - "renewable source of"
+   - "source of power"
+
+--- Pair 2: doc1.txt vs doc4.txt ---
+Word frequency similarity (cosine) : 71.86%
+Shared vocabulary (jaccard)        : 48.08%
+Common phrase overlap              : 53.66%
+FINAL SCORE                        : 62.76%
+Verdict                            : MODERATE - needs review
+Shared words: clean(1 vs 1) collect(1 vs 1) electricity(1 vs 1) energy(2 vs 1) house(1 vs 1) into(1 vs 1) 
+Common phrases (22):
+   - "solar energy is"
+   - "energy is a"
+   - "is a clean"
+   - "a clean and"
+   - "clean and renewable"
+   - "and renewable source"
+   - "renewable source of"
+   - "source of power"
+
+--- Pair 3: doc2.txt vs doc4.txt ---
+Word frequency similarity (cosine) : 69.96%
+Shared vocabulary (jaccard)        : 43.40%
+Common phrase overlap              : 46.34%
+FINAL SCORE                        : 58.15%
+Verdict                            : MODERATE - needs review
+Shared words: clean(1 vs 1) collect(1 vs 1) electricity(1 vs 1) energy(2 vs 1) into(1 vs 1) many(1 vs 1) 
+Common phrases (19):
+   - "solar energy is"
+   - "energy is a"
+   - "is a clean"
+   - "a clean and"
+   - "clean and renewable"
+   - "and renewable source"
+   - "renewable source of"
+   - "source of power"
+
+--- Pair 4: doc1.txt vs doc3.txt ---
+Word frequency similarity (cosine) : 34.99%
+Shared vocabulary (jaccard)        : 9.59%
+Common phrase overlap              : 0.00%
+FINAL SCORE                        : 17.49%
+Verdict                            : LOW - looks original
+Shared words: can(1 vs 1) 
+Common phrases (0):
+
+--- Pair 5: doc2.txt vs doc3.txt ---
+Word frequency similarity (cosine) : 30.66%
+Shared vocabulary (jaccard)        : 9.72%
+Common phrase overlap              : 0.00%
+FINAL SCORE                        : 15.33%
+Verdict                            : LOW - looks original
+Shared words: can(1 vs 1) 
+Common phrases (0):
+
+--- Pair 6: doc3.txt vs doc4.txt ---
+Word frequency similarity (cosine) : 26.46%
+Shared vocabulary (jaccard)        : 8.00%
+Common phrase overlap              : 0.00%
+FINAL SCORE                        : 13.23%
+Verdict                            : LOW - looks original
+Shared words: 
+Common phrases (0):
+
+Similarity matrix (final score %):
+            doc1.txt    doc2.txt    doc3.txt    doc4.txt    
+doc1.txt    100.0       81.0        17.5        62.8        
+doc2.txt    81.0        100.0       15.3        58.2        
+doc3.txt    17.5        15.3        100.0       13.2        
+doc4.txt    62.8        58.2        13.2        100.0       
+
+Saved: output/report.txt and output/results.csv
+CSV check: read back 6 rows
+Suspicious pairs: [doc1.txt & doc2.txt, doc1.txt & doc4.txt, doc2.txt & doc4.txt]
+Most similar pair: doc1.txt & doc2.txt (81.0%)
+
+Database skipped: No suitable driver found for jdbc:sqlite:output/plagiarism.db
+(add lib/sqlite-jdbc.jar to enable it - see README)
+
+Program finished. Documents created: 4

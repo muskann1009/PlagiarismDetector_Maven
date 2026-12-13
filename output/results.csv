@@ -1,0 +1,16 @@
+docA,docB,cosine,jaccard,phraseOverlap,finalScore
+doc1.txt,essay_original.pdf,92.17,79.17,100.00,96.08
+doc2.txt,essay_copied.pdf,91.12,74.00,100.00,95.56
+doc1.txt,doc2.txt,91.63,74.42,70.45,81.04
+doc2.txt,essay_original.pdf,84.27,60.38,70.45,77.36
+doc1.txt,essay_copied.pdf,84.98,60.00,67.39,76.19
+essay_copied.pdf,essay_original.pdf,77.79,50.77,50.82,64.31
+doc1.txt,doc4.txt,71.86,48.08,53.66,62.76
+doc4.txt,essay_original.pdf,63.63,40.32,53.66,58.65
+doc2.txt,doc4.txt,69.96,43.40,46.34,58.15
+doc4.txt,essay_copied.pdf,69.73,43.55,46.34,58.04
+doc3.txt,essay_original.pdf,35.39,8.43,0.00,17.70
+doc1.txt,doc3.txt,34.99,9.59,0.00,17.49
+doc2.txt,doc3.txt,30.66,9.72,0.00,15.33
+doc3.txt,essay_copied.pdf,28.11,8.24,0.00,14.06
+doc3.txt,doc4.txt,26.46,8.00,0.00,13.23

@@ -1,0 +1,4 @@
+docA,docB,cosine,jaccard,phraseOverlap,finalScore
+doc1.txt,doc2.txt,91.63,74.42,70.45,81.04
+doc1.txt,doc3.txt,abc,9.59,0.00,17.49
+doc2.txt,doc3.txt,30.66,9.72
